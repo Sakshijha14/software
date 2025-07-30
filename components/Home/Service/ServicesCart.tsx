@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import React from 'react'
-import { GoArrowLeft, GoArrowUpRight } from 'react-icons/go';
+import {  GoArrowUpRight } from 'react-icons/go';
 
 
 type Props={

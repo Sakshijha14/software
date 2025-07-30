@@ -2,7 +2,6 @@
 
 import ThemeToggle from "@/components/Helper/ThemeToggle";
 import { NavLinks } from "@/Constant/constant";
-import { ThemeProvider } from "next-themes";
 import Link from "next/link";
 import React, { useEffect, useState } from "react";
 import { GrTechnology } from "react-icons/gr";

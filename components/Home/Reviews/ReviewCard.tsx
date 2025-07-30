@@ -20,7 +20,9 @@ const ReviewCard = ({reviewTitle,userImage,userName,role}:Props) => {
         <FaStar className="text-yellow-500 w-5 h-6"/>
         <FaStar className="text-yellow-500 w-5 h-6"/>
       </div>
-      <p className="mt-5 text-base md:text-lg font-medium text-gray-800">"This product exceeded my expectations. It's user-friendly, well-designed, and delivers exactly what it promises. The performance is smooth, and the support team was quick to assist when I had questions. I’d highly recommend it to anyone looking for a reliable solution."</p>
+<p className="mt-5 text-base md:text-lg font-medium text-gray-800">
+  &quot;This product exceeded my expectations. It&apos;s user-friendly, well-designed, and delivers exactly what it promises. The performance is smooth, and the support team was quick to assist when I had questions. I&rsquo;d highly recommend it to anyone looking for a reliable solution.&quot;
+</p>
       <span className="block w-full h-[1px] bg-gray-300 mt-6 mb-6"></span>
       <div className="flex items-center justify-between">
         <div className="flex items-center space-x-4">
