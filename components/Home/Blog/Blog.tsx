@@ -13,7 +13,6 @@ const Blog = () => {
         </h2>
       </div>
 
-      {/* ✅ Single grid for all blog cards */}
       <div className="w-[80%] mt-16 mx-auto grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6">
         <BlogCard image="/images/b1.png" title="Expert Advice for Growing Your Digital Presence" />
         <BlogCard image="/images/b2.png" title="Data-Driven Strategies & Case Studies Success" />
